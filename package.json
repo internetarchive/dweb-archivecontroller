@@ -9,7 +9,7 @@
   },
   "description": "Archive UI to run in Browser",
   "dependencies": {
-    "@babel/core": "^7.21.0",
+    "@babel/core": "^8.1.5",
     "@stratumn/canonicaljson": "^1.0.3",
     "async": "^3.2.4",
     "bencode": "^2.0.3",
@@ -40,7 +40,7 @@
     "uglifyjs-webpack-plugin": "^2.2.0",
     "webpack": "^5.75.0",
     "webpack-cli": "^5.0.1",
-    "webpack-dev-server": "^4.11.1"
+    "webpack-dev-server": "^6.2.0"
   },
   "homepage": "https://github.com/internetarchive/dweb-archivecontroller#readme",
   "keywords": ["dweb"],
